@@ -2,7 +2,7 @@ const url = "https://api.api-ninjas.com/v1/animals?name=cheetah";
 const options ={
     method: "GET",
     headers: {
-        "X-Api-Key" : "FpZZzesGAGq5p3fxQKi3tmAceyWC2D0Da8AYTTkM",
+        "X-Api-Key" : "APIไม่ควรโชว์ในที่สาธารณะ",
         "Content-Type": "application/json",
     },
 };
