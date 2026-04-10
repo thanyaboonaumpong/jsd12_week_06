@@ -1,8 +1,5 @@
-require('dotenv').config(); // 1. ดึงกุญแจลับจากกระเป๋า (.env)
-
 function getBitcoinPrice() {
-    const apiKey = process.env.API_NINJAS_KEY; // 2. หยิบกุญแจมาใช้
-    const url = 'https://api.api-ninjas.com/v1/bitcoin'; // 3. ที่อยู่ของข้อมูล Bitcoin
+    const url = 'https://api.api-ninjas.com/v1/bitcoin';
 
     // --- เริ่มกระบวนการดึงข้อมูล ---
     fetch(url, {
